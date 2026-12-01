@@ -1,0 +1,62 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Incident Summary Cards */
+
+.incident-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.incident-summary-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.incident-summary-card h4 {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 12px;
+}
+
+.incident-summary-card h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: #1e293b;
+}
+
+.incident-summary-card p {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .incident-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .incident-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
